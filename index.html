@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FT.JUDWAA Esports Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* 🔹 Background Video */
+    #bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      opacity: 0.25;
+    }
+
+    body {
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      background-color: #0d0d0d;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1, h2, h3 {
+      margin: 15px 0;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #00bfff;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #fff;
+    }
+
+    h3 {
+      color: #00bfff;
+    }
+
+    .section {
+      margin-top: 40px;
+      padding: 20px;
+    }
+
+    .highlight {
+      color: #00bfff;
+      font-weight: bold;
+    }
+
+    .experience, .skills {
+      background: rgba(26, 26, 26, 0.8);
+      border-radius: 12px;
+      padding: 25px;
+      margin: 20px auto;
+      width: 90%;
+      max-width: 600px;
+      box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+      backdrop-filter: blur(4px);
+      cursor: pointer;
+      transition: box-shadow 0.4s ease, transform 0.4s ease;
+    }
+
+    /* 🔹 Glow on Hover */
+    .experience:hover, .skills:hover {
+      box-shadow: 0 0 25px rgba(0, 191, 255, 0.9);
+      transform: scale(1.02);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    .contact-item a {
+      color: #00bfff;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: 0.3s;
+    }
+
+    .contact-item a:hover {
+      color: #0099cc;
+      text-decoration: underline;
+    }
+
+    .contact-item img {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    /* ✨ Custom glow for each platform */
+    .contact-item img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Instagram hover: Blue glow */
+    .contact-item a[href*="instagram.com"] img:hover {
+      box-shadow: 0 0 10px rgba(0, 191, 255, 0.6);
+    }
+
+    /* WhatsApp hover: Green glow */
+    .contact-item a[href*="wa.me"] img:hover {
+      box-shadow: 0 0 10px rgba(0, 255, 0, 0.6);
+    }
+
+    /* YouTube hover: Red glow */
+    .contact-item a[href*="youtube.com"] img:hover {
+      box-shadow: 0 0 12px rgba(255, 0, 0, 0.8);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔹 Background Video -->
+  <video autoplay loop muted playsinline id="bg-video">
+    <source src="D:\meet\image\video.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+
+  <h2>OUR PORTFOLIO</h2>
+  <img src="D:\meet\image\Artboard_1.jpg" alt="FT.JUDWAA Logo" width="400" style="border-radius:15px; margin-top:10px;">
+
+  <h1>FT.JUDWAA</h1>
+
+  <div class="section">
+    <h2><i>INTRODUCTION</i></h2>
+    <p><i>We are passionate and energetic Esports duo casters with</i></p>
+    <h1>4 YEARS +</h1>
+    <h3>OF EXPERIENCE</h3>
+  </div>
+
+  <!-- 🔹 Experience Section -->
+  <div class="experience">
+    <h2><i>EXPERIENCE HIGHLIGHT</i></h2>
+    <p>• Provided <b>Live Commentary</b> for high profile tournaments</p>
+    <p><b>BGMI</b> | <b>Free Fire</b> | <b>Hyper Esports</b> | <b>Jasoos ESP</b> | <b>Invitus Esports</b></p>
+    <p class="highlight">Cast many professional events</p>
+  </div>
+
+  <!-- 🔹 Skills Section -->
+  <div class="skills">
+    <h2><i>KEY SKILLS</i></h2>
+    <ul style="list-style:none; line-height:1.8;">
+      <li>• Exceptional play-by-play commentary and color analysis</li>
+      <li>• Strong understanding of esports culture, player strategies, and game mechanics</li>
+    </ul>
+    <p class="highlight">Casting Language - Hindi</p>
+  </div>
+
+  <div class="section">
+    <h2><i>CONTACT</i></h2>
+    <p>Connect with us on social media!</p>
+
+    <div class="contact-info">
+      <div class="contact-item">
+        <a href="https://instagram.com/ft_judwaa" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+          FT_JUDWAA
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <a href="https://wa.me/917888948585" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+          +91 7888948585
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <a href="https://youtube.com/@ftjudwaa?si=nwOsr125u6QgrJf0" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+          FT.JUDWAA
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 FT.JUDWAA | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
